@@ -1,0 +1,6 @@
+@import './styles/global.css';
+@import './pages/HomePage.css';
+@import './pages/LoginPage.css';
+@import './pages/RegisterPage.css';
+@import './pages/VisitorPage.css';
+@import './pages/UserPage.css'
